@@ -4,6 +4,30 @@ ASCII Studio is a browser-based creative studio that turns images, videos, GIFs 
 
 The app runs as a modern retro workstation: a dark terminal-styled interface with a live CRT preview, not a command-line utility. All processing happens in the browser tab. There is no backend, account or upload step.
 
+![ASCII Studio — Image Studio preview](docs/screenshots/image-studio.png)
+
+## At a glance
+
+- **Workspaces:** Image, Video, GIF and Text, plus a local Gallery.
+- **Export:** PNG, TXT, WebM video and animated GIF.
+- **Processing:** 100% in the browser. No uploads, accounts or servers.
+- **Stack:** React 18, TypeScript 5.6, Vite 6, Canvas 2D and IndexedDB.
+
+## Table of contents
+
+- [Features](#features)
+- [Screenshots](#screenshots)
+- [Technology stack](#technology-stack)
+- [Getting started](#getting-started)
+- [How it works](#how-it-works)
+- [Local storage and privacy](#local-storage-and-privacy)
+- [Accessibility](#accessibility)
+- [Project limitations](#project-limitations)
+- [Project structure](#project-structure)
+- [Testing and build](#testing-and-build)
+- [Future improvements](#future-improvements)
+- [License](#license)
+
 ---
 
 ## Features
@@ -55,17 +79,27 @@ The app runs as a modern retro workstation: a dark terminal-styled interface wit
 
 ## Screenshots
 
-Screenshots are not included in the repository yet. Add them here when they exist:
+All screenshots are captured from the running application at 1440×900.
 
-| Screen | Suggested file | Status |
-| --- | --- | --- |
-| Image Studio | `docs/screenshots/image-studio.png` | Placeholder — file not present |
-| Video Studio | `docs/screenshots/video-studio.png` | Placeholder — file not present |
-| GIF Studio | `docs/screenshots/gif-studio.png` | Placeholder — file not present |
-| Text Studio | `docs/screenshots/text-studio.png` | Placeholder — file not present |
-| Gallery | `docs/screenshots/gallery.png` | Placeholder — file not present |
+### Image Studio
 
-No image is referenced above, so the README stays valid until screenshots are added.
+![Image Studio](docs/screenshots/image-studio.png)
+
+### Video Studio
+
+![Video Studio](docs/screenshots/video-studio.png)
+
+### GIF Studio
+
+![GIF Studio](docs/screenshots/gif-studio.png)
+
+### Text Studio
+
+![Text Studio](docs/screenshots/text-studio.png)
+
+### Gallery
+
+![Gallery](docs/screenshots/gallery.png)
 
 ---
 
