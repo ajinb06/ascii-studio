@@ -49,3 +49,5 @@ coverage/
 
 # Local tool data (Freebuff Desktop project folder)
 .freebuff/
+
+.vercel
